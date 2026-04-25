@@ -346,11 +346,10 @@ I ran the same 10 prompts on both. Here's the summary:
 
 <div align="center">
 
-**Rohit Jadhav**
+**Priyanshu kumar**
 *NIT Silchar (3rd Year) · Full Stack Developer · DevOps Enthusiast*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohitjadhav8849)
+
 
 </div>
 
